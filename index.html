@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodeFun | اتعلم برمجة صح</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#172554;--blue:#4361ee;--cyan:#22c7c9;--pink:#ff6b9a;--yellow:#ffd166;--bg:#f5f7ff;--ink:#24304a;--muted:#64748b;--white:#fff;--green:#159b70;--red:#d9485f;--line:#e5eaf5}
+*{box-sizing:border-box}body{margin:0;font-family:'Cairo','Noto Kufi Arabic',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}button,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:13px;padding:11px 18px;font-weight:700}button:disabled{opacity:.5;cursor:not-allowed}.top{background:linear-gradient(120deg,#172554,#3b4edb 65%,#19bfc2);color:white;padding:16px max(20px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{font-size:24px;font-weight:900}.brand span{color:#ffd166}.top small{opacity:.85}.wrap{max-width:1120px;margin:25px auto;padding:0 16px}.hero{background:linear-gradient(120deg,#e9edff,#e4fbfa);border-radius:26px;padding:30px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center}.hero h1{font-size:clamp(27px,4vw,42px);line-height:1.35;margin:5px 0 12px;color:var(--navy)}.hero p{color:#4c5c78}.hero-art{font-size:95px;text-align:center;filter:drop-shadow(0 12px 12px #7b8ac533)}.pill{display:inline-block;background:#fff;color:#4054c8;padding:5px 13px;border-radius:30px;font-size:13px;font-weight:bold}.primary{background:var(--blue);color:#fff}.secondary{background:#e9edff;color:#3346bb}.success{background:#dff8ef;color:#087653}.warning{background:#fff1d4;color:#8a5a00}.danger{background:#ffe7eb;color:#a62c43}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;margin:18px 0;box-shadow:0 7px 25px #263c7510}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.tile{background:#fff;border:1px solid var(--line);border-radius:18px;padding:19px}.tile .emoji{font-size:32px}.tile h3{margin:6px 0;color:var(--navy)}.muted{color:var(--muted)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.hidden{display:none!important}.nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.nav button{background:white;color:#3f4d6a;border:1px solid var(--line)}.nav button.active{background:#e9edff;color:#3346bb;border-color:#cbd4ff}.lesson-head{background:linear-gradient(110deg,#eef1ff,#e8fbfa);padding:20px;border-radius:18px}.steps{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.step{background:#f1f4fb;border-radius:20px;padding:6px 12px;font-size:13px}.step.done{background:#dff8ef;color:#087653}.codebox{background:#101827;color:#e8f0ff;border-radius:16px;overflow:hidden;margin:12px 0}.codebar{display:flex;justify-content:space-between;align-items:center;background:#1b2940;padding:9px 14px;color:#b9c9e8;font-size:13px}.editor{width:100%;min-height:180px;background:#101827;color:#e8f0ff;border:0;outline:0;resize:vertical;padding:17px;direction:ltr;text-align:left;font:15px/1.7 Consolas,monospace;tab-size:2}.output{background:#f7f9fd;border:1px solid var(--line);border-radius:13px;padding:13px;min-height:52px;white-space:pre-wrap;direction:ltr;text-align:left;font:14px/1.7 Consolas,monospace}.feedback{padding:13px 15px;border-radius:13px;margin:12px 0}.fb-ok{background:#e2f8ef;color:#087653}.fb-bad{background:#fff0f1;color:#a62c43}.fb-info{background:#edf2ff;color:#3346bb}.task{background:#fff8e8;border:1px solid #ffe4a6;border-radius:15px;padding:15px}.video{display:block;background:#f0f4ff;border-radius:14px;padding:14px;color:#3549b9;text-decoration:none;font-weight:bold}.quiz-opt{display:block;width:100%;text-align:right;background:#f6f8fd;border:1px solid var(--line);margin:8px 0;color:var(--ink)}.quiz-opt.selected{border-color:var(--blue);background:#eaf0ff}.progress{height:9px;background:#e9edf5;border-radius:20px;overflow:hidden}.progress>div{height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));width:0}.certificate{border:8px double #d4a83d;padding:30px;text-align:center;background:#fffdf5;border-radius:10px}.certificate h2{color:#9b7421;font-size:32px}.small{font-size:13px}.footer{text-align:center;color:#8090aa;padding:30px}.tag{font-size:12px;background:#e8fbfa;color:#087a7b;padding:3px 9px;border-radius:20px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero-art{font-size:65px}.grid{grid-template-columns:1fr}.wrap{margin:15px auto}.card{padding:16px}.top{padding:13px 16px}}
+
+body.gate-mode{min-height:100vh;background:linear-gradient(145deg,#173d78 0%,#2459a0 52%,#4d83cf 100%);display:flex;flex-direction:column;justify-content:center}
+body.gate-mode .top,body.gate-mode .footer{display:none}
+body.gate-mode .wrap{width:100%;max-width:690px;margin:0 auto;padding:20px}
+.cover-card{background:#fff;border-radius:24px;padding:30px 28px;box-shadow:0 22px 55px #0b1e4938;text-align:center}
+.cover-icon{width:58px;height:58px;border-radius:18px;background:#eef3ff;display:grid;place-items:center;font-size:29px;margin:0 auto 12px}
+.cover-title{font-size:clamp(25px,5vw,34px);color:#172554;margin:8px 0}
+.cover-subtitle{font-size:13px;color:#8a93a5;margin:0 0 22px}
+.cover-details{background:#f2f5fd;border-radius:15px;padding:15px 17px;text-align:right;margin:18px 0 20px;font-size:14px}
+.cover-details p{margin:5px 0;color:#526078}.cover-details b{color:#31549a}
+.cover-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 8px}
+.cover-fields input{width:100%;min-width:0;border:1px solid #dce3ef;border-radius:12px;padding:12px;text-align:right;background:#fff;color:#25324b}
+.cover-start{width:100%;background:#315aa5;color:#fff;margin-top:8px;padding:13px}
+@media(max-width:520px){.cover-card{padding:24px 18px}.cover-fields{grid-template-columns:1fr}.cover-details{font-size:13px}}
+
+/* CodeFun home landing section */
+.home-hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#172554 0%,#3158c9 58%,#19aeb8 100%);color:#fff;border-radius:28px;padding:clamp(26px,5vw,54px);margin:8px 0 22px;box-shadow:0 18px 42px #243b7a25}
+.home-hero:after{content:'</>';position:absolute;left:5%;top:8%;font:900 clamp(64px,12vw,130px)/1 Consolas,monospace;color:#ffffff13;transform:rotate(-9deg)}
+.home-hero .eyebrow{display:inline-block;background:#ffffff20;border:1px solid #ffffff40;border-radius:30px;padding:6px 15px;font-weight:800;font-size:14px}
+.home-hero h1{font-size:clamp(34px,6vw,58px);line-height:1.25;margin:16px 0 8px;color:#fff;font-weight:900}
+.home-hero .slogan{font-size:clamp(19px,3vw,27px);font-weight:800;color:#ffe18a;margin:0 0 12px}
+.home-hero p{font-size:16px;color:#eef5ff;max-width:650px;margin:0 0 22px}
+.home-hero .hero-cta{background:#ffd166;color:#172554;padding:14px 28px;border-radius:15px;font-size:17px;font-weight:900;box-shadow:0 8px 18px #081b4938}
+.objectives-card{padding:clamp(20px,4vw,34px);border:2px solid #dce5ff;box-shadow:0 12px 32px #263c7512}
+.objectives-card>h2{font-size:clamp(25px,4vw,34px);color:#172554;margin:5px 0}
+.objective-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:20px 0}
+.objective-item{background:linear-gradient(135deg,#f8faff,#effbfb);border:1px solid #dce7fa;border-radius:17px;padding:17px;min-height:112px}
+.objective-item b{display:block;color:#203b82;font-size:17px;margin-bottom:5px}
+.objective-item p{margin:0;color:#58677f}
+.quiz-feedback{display:block;width:100%;padding:15px 17px;border-radius:15px;font-size:16px;font-weight:800;line-height:1.8;margin:16px 0 12px;border:2px solid transparent;min-height:54px}
+.quiz-feedback.waiting{background:#edf3ff;color:#2948a3;border-color:#d7e2ff}
+.quiz-feedback.correct{background:#d9f8e9;color:#086b45;border-color:#45c58b}
+.quiz-feedback.wrong{background:#ffe1e5;color:#a51e36;border-color:#f07889}
+.quiz-opt{position:relative;padding:13px 16px;font-weight:700;transition:background .15s,border-color .15s;}
+.quiz-opt.is-correct{background:#d9f8e9!important;border:2px solid #20a66a!important;color:#075c3c!important}
+.quiz-opt.is-wrong{background:#ffe1e5!important;border:2px solid #df5368!important;color:#9e1e32!important}
+.quiz-opt .answer-mark{float:left;font-size:20px;font-weight:900;margin-right:8px}
+.quiz-opt.is-correct .answer-mark{color:#07834e}
+.quiz-opt.is-wrong .answer-mark{color:#c52d47}
+@media(max-width:650px){.objective-grid{grid-template-columns:1fr}.home-hero{border-radius:20px}}
+
+</style></head>
+<body class="gate-mode">
+<section id="entry" class="wrap">
+ <div class="cover-card">
+  <div class="cover-icon">💻</div>
+  <h1 class="cover-title">البرمجة</h1>
+  <p class="cover-subtitle">رحلتك التعليمية نحو عالم التكنولوجيا والابتكار</p>
+  <div class="cover-details">
+   <p><b>إعداد الطالبة:</b> حبيبة حمادة محمد عفيفي</p>
+   <p><b>الكلية:</b> كلية التربية النوعية</p>
+   <p><b>الجامعة:</b> جامعة المنوفية</p>
+   <p><b>الشعبة:</b> تكنولوجيا التعليم والمعلومات</p>
+   <p><b>تحت إشراف:</b> د. هبة عثمان</p>
+  </div>
+  <h3 style="font-size:16px;color:#33415f;margin:12px 0">ابدأ رحلتك التعليمية الآن</h3>
+  <div class="cover-fields">
+   <input id="studentName" placeholder="اسم الطالب / الطالبة" autocomplete="name">
+   <input id="studentGrade" placeholder="الصف الدراسي">
+  </div>
+  <button class="cover-start" onclick="enterSite()">ابدأ التعلم 🚀</button>
+ </div>
+</section>
+<header class="top" id="siteHeader"><div><div class="brand">Code<span>Fun</span> 💻</div><small>اتعلم برمجة صح — جرّب، اكتب، اكتشف الخطأ، واصلحه!</small></div><div class="row"><span id="studentLabel">مرحبًا بالمبرمج</span><button class="secondary" onclick="go('home')">الأهداف</button></div></header>
+<main class="wrap">
+<section id="home" class="hidden">
+ <div class="home-hero">
+  <span class="eyebrow">💻 بيئة تعلم إلكترونية تفاعلية</span>
+  <h1>CodeFun</h1>
+  <div class="slogan">اتعلم برمجة صح</div>
+  <p>جرّب واكتب واكتشف! ادخل عالم البرمجة خطوة بخطوة، تعلّم المفاهيم، اكتب الأكواد بنفسك، واكتشف الأخطاء وصحّحها كمبرمج محترف.</p>
+  <button class="hero-cta" onclick="document.getElementById('objectives').scrollIntoView({behavior:'smooth',block:'start'})">ابدأ رحلتك التعليمية 🚀</button>
+ </div>
+ <div id="objectives" class="card objectives-card">
+  <span class="pill">رحلتك تبدأ من هنا</span>
+  <h2>🎯 أهداف الرحلة التعليمية</h2>
+  <p>بنهاية هذه الرحلة، يُتوقع أن تكون قادرًا على:</p>
+  <div class="objective-grid">
+   <div class="objective-item"><b>1. فهم المتغيرات</b><p>توضيح مفهوم المتغير واستخدامه لتخزين البيانات واستدعائها.</p></div>
+   <div class="objective-item"><b>2. استخدام الجملة الشرطية IF</b><p>كتابة شرط برمجي لاتخاذ قرار وفق تحقق شرط معين.</p></div>
+   <div class="objective-item"><b>3. تطبيق الحلقات التكرارية LOOP</b><p>إنشاء حلقة تكرارية لتنفيذ الأوامر عددًا محددًا من المرات.</p></div>
+   <div class="objective-item"><b>4. كتابة الأكواد وتشغيلها</b><p>كتابة كود بنفسك واختبار ناتجه داخل محرر البرمجة.</p></div>
+   <div class="objective-item"><b>5. اكتشاف الأخطاء وتصحيحها</b><p>تحليل رسائل الخطأ وتعديل الكود للوصول إلى النتيجة المطلوبة.</p></div>
+  </div>
+  <div style="margin-top:22px;text-align:center"><button class="primary" style="font-size:17px;padding:14px 28px" onclick="beginPretest()">ابدأ الاختبار القبلي 📝</button></div>
+ </div>
+</section>
+<section id="quiz" class="hidden"><div class="card"><div class="between"><h2 id="quizTitle">الاختبار القبلي</h2><span id="quizCount" class="tag"></span></div><div class="progress"><div id="quizProgress"></div></div><div id="quizArea"></div><div id="quizFeedback" class="quiz-feedback waiting" role="status" aria-live="polite">اختار إجابة واحدة، وستظهر لك النتيجة بوضوح هنا.</div><div class="between"><span class="muted small">راجع التغذية الراجعة قبل الانتقال للسؤال التالي.</span><button id="quizNext" class="primary" disabled onclick="nextQuestion()">السؤال التالي</button></div></div></section>
+<section id="lesson" class="hidden"><div class="between"><div><span class="pill">مختبر البرمجة</span><h2 id="lessonTitle"></h2></div><button class="secondary" onclick="go('home')">العودة للرئيسية</button></div><div class="nav" id="lessonNav"></div><div id="lessonContent"></div></section>
+<section id="results" class="hidden"><div class="card"><h2>📊 نتيجتك في الرحلة</h2><div id="scoreSummary"></div><button class="primary" onclick="showCertificate()">اعرض شهادة التقدير</button></div></section>
+<section id="certificate" class="hidden"><div class="certificate"><div style="font-size:50px">🏆</div><h2>شهادة تقدير</h2><h3>CodeFun — اتعلم برمجة صح</h3><p>تُمنح هذه الشهادة إلى</p><h2 id="certName"></h2><p>لاجتيازه رحلة تعلم أساسيات البرمجة وإتمام أنشطة المتغيرات والجمل الشرطية والحلقات التكرارية.</p><p>استمر في التجربة… فكل مبرمج بدأ بمحاولة! ✨</p><p id="certDate"></p><button class="primary" onclick="window.print()">طباعة / حفظ PDF</button> <button class="secondary" onclick="go('results')">رجوع</button></div></section>
+</main><div class="footer">CodeFun © بيئة تعلم إلكترونية تفاعلية — اكتب الكود بنفسك وتعلم بالممارسة</div>
+<script>
+const $=id=>document.getElementById(id);
+let student='طالب',preScore=null,postScore=null,quizMode='pre',qIndex=0,qScore=0,answered=false,completed=[false,false,false],currentLesson=0;
+const questions=[
+['ما المقصود بالمتغير في البرمجة؟',['مكان لتخزين قيمة يمكن استخدامها','أمر لطباعة النص فقط','نوع من الصور','خطأ في البرنامج'],0,'المتغير مساحة في الذاكرة نخزن فيها قيمة مثل الاسم أو العمر.'],
+['أي كلمة تُستخدم لإنشاء متغير قابل لتغيير قيمته في JavaScript؟',['repeat','let','if','print'],1,'نستخدم let لإنشاء متغير يمكن تغيير قيمته لاحقًا.'],
+['ما ناتج الكود: let x = 5; console.log(x);',['x','0','5','خطأ'],2,'المتغير x يحمل القيمة 5، لذلك ستظهر 5.'],
+['ما وظيفة الجملة الشرطية if؟',['تكرار الأوامر','تخزين البيانات','اتخاذ قرار حسب تحقق شرط','إنهاء البرنامج'],2,'if تختبر شرطًا، وتنّفذ الأوامر إذا كان الشرط صحيحًا.'],
+['أي رمز يعني "أكبر من" في JavaScript؟',['=','>','<','=='],1,'الرمز > يعني أكبر من.'],
+['ماذا يحدث إذا كان الشرط داخل if غير صحيح ولا يوجد else؟',['تنفذ if على أي حال','يتوقف الجهاز','لا تنفذ أوامر if','تتكرر الجملة'],2,'إذا كان الشرط خطأ، يتم تجاوز جسم if.'],
+['ما وظيفة الحلقة التكرارية؟',['تكرار تنفيذ أوامر','حذف المتغيرات','رسم الصور','تغيير لون الشاشة فقط'],0,'الحلقة تنفذ مجموعة أوامر أكثر من مرة وفق شرط أو عدد محدد.'],
+['كم مرة تتكرر الحلقة: for(let i=1;i<=3;i++)؟',['مرتين','3 مرات','4 مرات','مرة واحدة'],1,'تبدأ i من 1 وتستمر ما دامت i أصغر من أو تساوي 3؛ إذن 3 مرات.'],
+['أي جزء في for يغيّر قيمة العداد عادةً؟',['let','console.log','i++','{}'],2,'i++ يزيد قيمة العداد واحدًا بعد كل دورة.'],
+['ما أفضل طريقة للتعامل مع خطأ في الكود؟',['حذف البرنامج','تجاهل الخطأ','قراءة الرسالة وتحديد السطر وتصحيحه','إعادة تشغيل الجهاز فقط'],2,'المبرمج الجيد يقرأ رسالة الخطأ، يحدد السبب، ثم يجرب التصحيح.']
+];
+const lessons=[
+{title:'الدرس الأول: المتغيرات 📦',problem:'تخيّل أنك تصمم برنامجًا يسجل اسم الطالب وعمره. هل ستكتب الاسم والعمر يدويًا في كل مكان؟ نحتاج مكانًا نخزن فيه البيانات ونستدعيها وقتما نريد.',concept:'المتغير مثل صندوق له اسم نضع بداخله قيمة. في JavaScript نستخدم let أو const. نستخدم let إذا كانت القيمة قابلة للتغيير، وconst إذا كانت ثابتة.',example:'let studentName = "Mona";\\nlet age = 15;\\nconsole.log(studentName);\\nconsole.log(age);',video:'https://www.youtube.com/results?search_query=شرح+المتغيرات+JavaScript+للمبتدئين+بالعربي',task:'اكتب متغيرًا اسمه city واجعل قيمته "Cairo"، ثم متغيرًا اسمه year واجعل قيمته 2026، واطبع القيمتين باستخدام console.log.',starter:'// اكتب الحل هنا\\n',checks:[{test:/let\s+city\s*=\s*["']Cairo["']\s*;/,msg:'أنشئ المتغير city باستخدام let واجعل قيمته النص "Cairo".'},{test:/let\s+year\s*=\s*2026\s*;/,msg:'أنشئ المتغير year واجعل قيمته العدد 2026.'},{test:/console\.log\s*\(\s*city\s*\)/,msg:'اطبع city باستخدام console.log(city).'}, {test:/console\.log\s*\(\s*year\s*\)/,msg:'اطبع year باستخدام console.log(year).'}],hint:'تذكّر: النص يوضع بين علامتي اقتباس، وكل أمر ينتهي بفاصلة منقوطة ;',challenge:'تحدي إضافي: غيّر قيمة city إلى "Alexandria" واطبعها مرة أخرى.'},
+{title:'الدرس الثاني: الجملة الشرطية IF 🚦',problem:'برنامج المسابقة يحتاج أن يقرر: هل حصل الطالب على درجة النجاح؟ لا نريد أن نخبر كل الطلاب بالنتيجة نفسها؛ نريد قرارًا يعتمد على الدرجة.',concept:'الجملة الشرطية if تجعل البرنامج يختار ما ينفذه حسب تحقق شرط. ويمكن استخدام else لتحديد ما يحدث إذا لم يتحقق الشرط.',example:'let mark = 75;\\nif (mark >= 50) {\\n  console.log("ناجح");\\n} else {\\n  console.log("حاول مرة أخرى");\\n}',video:'https://www.youtube.com/results?search_query=شرح+الجملة+الشرطية+if+JavaScript+بالعربي',task:'اكتب متغير mark قيمته 40. إذا كانت الدرجة أكبر من أو تساوي 50 اطبع "ناجح"، وإلا اطبع "حاول مرة أخرى".',starter:'// اكتب الحل هنا\\n',checks:[{test:/let\s+mark\s*=\s*40\s*;/,msg:'أنشئ المتغير mark واجعل قيمته 40.'},{test:/if\s*\(\s*mark\s*>=\s*50\s*\)/,msg:'اكتب شرط if بحيث يفحص هل mark أكبر من أو تساوي 50.'},{test:/console\.log\s*\(\s*["']ناجح["']\s*\)/,msg:'داخل if اطبع كلمة "ناجح".'},{test:/else\s*\{[\s\S]*console\.log\s*\(\s*["']حاول مرة أخرى["']\s*\)/,msg:'أضف else واطبع داخلها "حاول مرة أخرى".'}],hint:'استخدم >= للمقارنة، وضع أوامر if داخل { }، ثم أضف else.',challenge:'تحدي إضافي: غيّر mark إلى 85 وشغّل الكود. ماذا تتوقع أن يظهر؟'},
+{title:'الدرس الثالث: الحلقات التكرارية LOOP 🔁',problem:'تريد طباعة الأرقام من 1 إلى 5. هل ستكتب خمسة أوامر console.log؟ يمكننا استخدام حلقة تكرارية تختصر العمل.',concept:'حلقة for تكرر الأوامر. تتكون غالبًا من بداية العداد، وشرط الاستمرار، وخطوة التغيير. انتبه حتى لا تكتب شرطًا يجعل الحلقة لا تنتهي.',example:'for (let i = 1; i <= 5; i++) {\\n  console.log(i);\\n}',video:'https://www.youtube.com/results?search_query=شرح+حلقات+التكرار+for+JavaScript+بالعربي',task:'اكتب حلقة for تطبع الأرقام من 1 إلى 5. ابدأ العداد من 1، واستمر حتى 5، وزد العداد بمقدار 1.',starter:'// اكتب الحلقة هنا\\n',checks:[{test:/for\s*\(\s*let\s+i\s*=\s*1\s*;/,msg:'ابدأ حلقة for بإنشاء العداد i واجعل قيمته 1.'},{test:/i\s*<=\s*5\s*;/,msg:'اجعل شرط استمرار الحلقة i <= 5.'},{test:/i\+\+|i\s*\+=\s*1/,msg:'أضف خطوة زيادة العداد i++ أو i += 1.'},{test:/console\.log\s*\(\s*i\s*\)/,msg:'اطبع قيمة العداد داخل الحلقة باستخدام console.log(i).'}],hint:'شكل for: for (let i = 1; i <= 5; i++) { ... }',challenge:'تحدي إضافي: اجعل الحلقة تطبع الأعداد من 2 إلى 10 بزيادة 2.'}
+];
+function go(page){if(page==='quiz' && quizMode==='post' && !completed.every(Boolean)){alert('أكمل الدروس الثلاثة أولًا قبل الاختبار البعدي.');return}if(page==='lesson' && preScore===null){alert('أكمل الاختبار القبلي أولًا.');return}['entry','home','quiz','lesson','results','certificate'].forEach(x=>{if($(x))$(x).classList.toggle('hidden',x!==page)});document.body.classList.toggle('gate-mode',page==='entry');window.scrollTo(0,0)}
+function enterSite(){student=$('studentName').value.trim()||'طالب';$('studentLabel').textContent='أهلًا، '+student+' 👋';['entry','home','quiz','lesson','results','certificate'].forEach(id=>$(id).classList.toggle('hidden',id!=='home'));document.body.classList.remove('gate-mode');window.scrollTo(0,0)}
+function beginPretest(){quizMode='pre';beginQuiz()}
+function beginQuiz(){qIndex=0;qScore=0;answered=false;$('quizTitle').textContent=quizMode==='pre'?'الاختبار القبلي':'الاختبار البعدي';go('quiz');drawQuestion()}
+function drawQuestion(){answered=false;let q=questions[qIndex];$('quizCount').textContent=`السؤال ${qIndex+1} من ${questions.length}`;$('quizProgress').style.width=(qIndex/questions.length*100)+'%';$('quizArea').innerHTML=`<h3>${q[0]}</h3>${q[1].map((o,i)=>`<button class="quiz-opt" onclick="answerQuiz(${i})"><span>${['أ','ب','ج','د'][i]}) ${o}</span></button>`).join('')}`;$('quizFeedback').className='quiz-feedback waiting';$('quizFeedback').textContent='اختار إجابة واحدة، وستظهر لك النتيجة بوضوح هنا.';$('quizNext').disabled=true;$('quizNext').textContent=qIndex===9?'إنهاء الاختبار':'السؤال التالي'}
+function answerQuiz(i){if(answered)return;answered=true;let q=questions[qIndex],buttons=document.querySelectorAll('.quiz-opt');buttons.forEach((b,n)=>{b.disabled=true;if(n===q[2]){b.classList.add('is-correct');b.insertAdjacentHTML('beforeend','<span class="answer-mark" aria-label="إجابة صحيحة">✓</span>')}if(n===i&&i!==q[2]){b.classList.add('is-wrong');b.insertAdjacentHTML('beforeend','<span class="answer-mark" aria-label="إجابة خاطئة">✕</span>')}});if(i===q[2]){qScore++;$('quizFeedback').className='quiz-feedback correct';$('quizFeedback').innerHTML='✓ إجابة صحيحة! أحسنت، اختيارك صحيح. '+q[3]}else{$('quizFeedback').className='quiz-feedback wrong';$('quizFeedback').innerHTML='✕ إجابة غير صحيحة. الإجابة الصحيحة هي: <b>'+q[1][q[2]]+'</b>. '+q[3]}$('quizNext').disabled=false}
+function nextQuestion(){if(!answered)return;if(qIndex<9){qIndex++;drawQuestion();return}if(quizMode==='pre'){preScore=qScore;currentLesson=0;renderLesson(0);go('lesson')}else{postScore=qScore;$('scoreSummary').innerHTML=`<p>الاختبار القبلي: <b>${preScore}/10</b></p><p>الاختبار البعدي: <b>${postScore}/10</b></p><h3>${postScore>preScore?'تقدم رائع! ارتفعت نتيجتك 🎉':postScore===preScore?'حافظت على مستواك، واصل التدريب!':'راجع الدروس وحاول مرة أخرى، فالتعلم بالمحاولة.'}</h3>`;go('results')}}
+function renderLesson(n){if(preScore===null){alert('أكمل الاختبار القبلي أولًا.');go('home');return}if(n>0&&!completed[n-1]){alert('أكمل الدرس السابق وأنشطته أولًا.');return}currentLesson=n;let l=lessons[n];$('lessonTitle').textContent=l.title;$('lessonNav').innerHTML=lessons.map((x,i)=>`<button class="${i===n?'active':''}" onclick="renderLesson(${i})" ${i>0&&!completed[i-1]?"disabled":""}>${i+1}. ${['المتغيرات','IF','LOOP'][i]} ${completed[i]?'✓':''}</button>`).join('');$('lessonContent').innerHTML=`
+<div class="lesson-head"><h3>🎯 موقف من الحياة</h3><p>${l.problem}</p><span class="tag">فكّر: كيف يمكن للبرنامج حل المشكلة؟</span></div>
+<div class="card"><h3>🧠 اكتشف المفهوم</h3><p>${l.concept}</p><h4>مثال توضيحي</h4><div class="codebox"><div class="codebar"><span>مثال JavaScript</span><span>اقرأ ولا تحفظ فقط</span></div><pre class="editor" style="min-height:auto;white-space:pre-wrap">${escapeHtml(l.example.replace(/\\n/g,'\n'))}</pre></div><a class="video" href="${l.video}" target="_blank" rel="noopener">▶ شاهد فيديو شرح إضافي على YouTube</a></div>
+<div class="card"><h3>🛠️ جرّب بنفسك — مختبر كتابة الكود</h3><div class="task"><b>مهمتك:</b><p>${l.task}</p><p class="small muted">${l.hint}</p></div><p><b>اكتب الكود في المحرر التالي:</b></p><div class="codebox"><div class="codebar"><span>✍️ محرر الكود</span><span>JavaScript</span></div><textarea id="codeEditor" class="editor" spellcheck="false" placeholder="اكتب الكود هنا...">${l.starter}</textarea></div><div class="row"><button class="primary" onclick="runCode()">▶ تشغيل الكود</button><button class="secondary" onclick="checkCode()">✓ تحقق من الحل</button><button class="warning" onclick="resetCode()">إعادة المحاولة</button></div><h4>📟 ناتج التشغيل</h4><div id="codeOutput" class="output">لم يتم تشغيل الكود بعد.</div><div id="codeFeedback" class="feedback fb-info">بعد كتابة الكود اضغط «تشغيل الكود» لرؤية الناتج، ثم «تحقق من الحل» لمراجعة المطلوب.</div></div>
+<div class="card"><h3>🏁 تحدي المبرمج</h3><p>${l.challenge}</p><details><summary>تلميح عند الحاجة</summary><p>${l.hint}</p></details><p class="muted small">لا تنتقل قبل أن تجرب كتابة الكود بنفسك، حتى لو احتجت أكثر من محاولة.</p><button class="success" onclick="completeLesson(${n})">أنهيت النشاط وفهمت الفكرة ✓</button> <button class="secondary" onclick="${n<2?`nextLesson(${n})`:'startPost()'}">${n<2?'الدرس التالي':'الانتقال للاختبار البعدي'}</button></div>`;
+}
+function escapeHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function runCode(){let code=$('codeEditor').value;let out=$('codeOutput');out.textContent='جارٍ التشغيل...';let frame=document.createElement('iframe');frame.setAttribute('sandbox','allow-scripts');frame.style.display='none';let safe=code.replace(/<\/script/gi,'<\\/script');frame.srcdoc=`<script>const logs=[];const old=console.log;console.log=(...a)=>logs.push(a.map(x=>String(x)).join(' '));try{${safe}\nparent.postMessage({type:'cf-output',logs},'*')}catch(e){parent.postMessage({type:'cf-error',error:e.name+': '+e.message},'*')}<\/script>`;let done=false;function handler(e){if(e.source!==frame.contentWindow)return;if(e.data.type==='cf-output'){out.textContent=e.data.logs.length?e.data.logs.join('\n'):'تم تشغيل الكود، لكن لم تطبع أي نتيجة.';out.style.color='#087653';}else if(e.data.type==='cf-error'){out.textContent='خطأ أثناء التشغيل: '+e.data.error;out.style.color='#b4233b'}window.removeEventListener('message',handler);frame.remove();done=true}window.addEventListener('message',handler);document.body.appendChild(frame);setTimeout(()=>{if(!done){window.removeEventListener('message',handler);frame.remove();out.textContent='انتهى وقت التشغيل. راجع الحلقة؛ ربما لا تنتهي.';out.style.color='#b4233b'}},1200)}
+function checkCode(){let l=lessons[currentLesson],code=$('codeEditor').value,missing=l.checks.filter(c=>!c.test.test(code));let fb=$('codeFeedback');if(missing.length===0){fb.className='feedback fb-ok';fb.innerHTML='🎉 ممتاز! حققت كل متطلبات المهمة. أنت كتبت الحل بنفسك. شغّل الكود وتأكد من الناتج، ثم أكمل التحدي.'}else{let idx=l.checks.length-missing.length+1;fb.className='feedback fb-bad';fb.innerHTML=`لسه فيه ${missing.length} خطوة محتاجة مراجعة. <b>راجع:</b> ${missing[0].msg}<br>💡 ${l.hint}<br><span class="small">اقرأ المطلوب وعدّل الكود ثم اضغط تحقق مرة أخرى. لن نعطيك الحل كاملًا؛ أنت تقدر تكتشفه!</span>`}}
+function resetCode(){$('codeEditor').value=lessons[currentLesson].starter;$('codeOutput').textContent='تم مسح المحاولة. ابدأ من جديد!';$('codeFeedback').className='feedback fb-info';$('codeFeedback').textContent='اكتب الحل بنفسك، ويمكنك المحاولة أكثر من مرة.'}
+function completeLesson(n){completed[n]=true;if(completed.every(Boolean)){if(confirm('أحسنت! أنهيت الدروس الثلاثة. هل تريد بدء الاختبار البعدي؟'))startPost();else renderLesson(n)}else{alert('تم تسجيل إكمال الدرس! يمكنك مراجعة الدرس أو الانتقال للدرس التالي.');renderLesson(n)}}
+function nextLesson(n){if(!completed[n]){alert('أنهِ نشاط هذا الدرس أولًا ثم انتقل للدرس التالي.');return}renderLesson(n+1)}
+function startPost(){if(!completed.every(Boolean)){alert('أكمل الدروس والأنشطة الثلاثة أولًا.');return}quizMode='post';beginQuiz()}
+function showCertificate(){$('certName').textContent=student;$('certDate').textContent='التاريخ: '+new Date().toLocaleDateString('ar-EG');go('certificate')}
+</script></body></html>
